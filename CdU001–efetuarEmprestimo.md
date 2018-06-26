@@ -23,8 +23,10 @@ P8. E formulário para fazer novo empréstimo.  ([RNG002](./regras_mensagens#rng
 P9. O caso de uso se encerra.    
 
 ## Fluxos Alternativos:  
+
 <a name="a1"/>    
-### A1 Usuário deseja fazer a devolução de um item   
+
+### A1. Usuário deseja fazer a devolução de um item   
 A1.1 O caso de uso se encerra.   
 
 ## Fluxos de Exceção:  
