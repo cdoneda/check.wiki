@@ -28,8 +28,10 @@ P9. O caso de uso se encerra.
 A1.1 O caso de uso se encerra.   
 
 ## Fluxos de Exceção:  
+
 <a name="e1"/>
-### E1. O usuário tenta devolver um item que foi retirado por outro usuário.       
-E1.1. Em XX, os sistema verifica que o item foi retirado por outro usuário.       
-E1.2. O sistema exibe mensagem para que um administrador devolva o item.        
-E1.3. O caso de uso se encerra.         
+
+### E1. O usuário tenta devolver um item que foi retirado por outro usuário.   
+E1.1. Em XX, os sistema verifica que o item foi retirado por outro usuário.          
+E1.2. O sistema exibe mensagem para que um administrador devolva o item.             
+E1.3. O caso de uso se encerra.              
