@@ -30,6 +30,10 @@ Você já retirou este item.
 ### MSG004:
 Você não possui nenhum item emprestado.
 ### MSG005:
-Item  foi devolvido.
+Item  foi devolvido: {Número de patrimônio}
 ### MSG006:
-A pesquisa não retornou resultados..
+A pesquisa não retornou resultados.
+### MSG007:
+Você não tem permissão para devolver este item. Solicite para um administrador.
+### MSG008:
+O item não está emprestado.
