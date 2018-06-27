@@ -1,0 +1,1 @@
+<img src="http://yuml.me/ifdog/diagram/usecase/[Administrador]^[Usuário],[Usuário]-(Efetuar login), [Usuário]-(efetuar empréstimo), [Usuário]-(efetuar devolução), [Administrador]-(efetuar devolução de qualquer usuário), [Administrador]-(Gerenciar equipamentos para empréstimo), [Administrador]-(Relatórios avançados), [Usuário]-(Relatórios básicos)"/>
