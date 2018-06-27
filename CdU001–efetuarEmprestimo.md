@@ -19,5 +19,5 @@ P4. O usuário faz a leitura do código de barras do número de patrimônio do i
 P5. O sistema valida o empréstimo. ([RNG001](./regras_mensagens#rng001), [RNG003](./regras_mensagens#rng003), [RNG004](./regras_mensagens#rng004), [RNG005](./regras_mensagens#rng005), [MSG001](./regras_mensagens#msg001), [MSG002](./regras_mensagens#msg002), [MSG003](./regras_mensagens#msg003), [MSG006](./regras_mensagens#msg006))     
 P6. O sistema exibe os itens emprestados.   
 P7. E exibe os detalhes do item recém adicionado.   
-P8. E formulário para fazer novo empréstimo.  ([RNG002](./regras_mensagens#rng002))    
+P8. E formulário para fazer novo empréstimo.     
 P9. O caso de uso se encerra.                 
