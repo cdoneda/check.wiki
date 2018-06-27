@@ -16,8 +16,8 @@ P1. O usuário solicita devolver um equipamento.
 P2. O sistema exibe os itens que o usuário possui emprestado.   
 P3. O sistema solicita o número de patrimônio.   
 P4. O usuário faz a leitura do código de barras do número de patrimônio do item.   
-P5. O sistema valida o empréstimo. ([RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001))     
-P6. O sistema apresenta uma mensagem de confirmação com o número de patrimônio do equipamento.   
+P5. O sistema valida a devolução. ([RNG001](./regras_mensagens#rng001), [RNG002](./regras_mensagens#rng002), [RNG003](./regras_mensagens#rng003), [MSG006](./regras_mensagens#msg006), [MSG007](./regras_mensagens#msg007), [MSG008](./regras_mensagens#msg008))     
+P6. O sistema apresenta uma mensagem de confirmação com o número de patrimônio do equipamento. ([MSG006](./regras_mensagens#msg006))     
 P7. E exibe atualiza os itens pendentes para devoluação.   
 P8. E formulário para fazer nova devolução.  ([RNG002](./regras_mensagens#rng002))    
 P9. O caso de uso se encerra.    
