@@ -31,3 +31,5 @@ Você já retirou este item.
 Você não possui nenhum item emprestado.
 ### MSG005:
 Item  foi devolvido.
+### MSG006:
+A pesquisa não retornou resultados..
