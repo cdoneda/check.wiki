@@ -6,7 +6,7 @@
 
 ### Especificação de Casos de Uso  
  - [CdU001 - Efetuar empréstimo](./CdU001–efetuarEmprestimo)   
- - [CdU002 - Efetuar devolução](./CdU001–efetuarDevolucao)   
+ - [CdU002 - Efetuar devolução](./CdU002–efetuarDevolucao)   
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
