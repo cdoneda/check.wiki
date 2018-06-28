@@ -11,6 +11,7 @@
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
  - [CdT001 – Efetuar Empréstimo](./CdT001-efetuarEmprestimo)
+ - [CdT002 - Efetuar devolução](./CdT002–efetuarDevolucao)   
 
 ## Ambiente de teste
  - https://alvorada.herokuapp.com/
