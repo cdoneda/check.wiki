@@ -1,10 +1,10 @@
-# # CdT001 - Efetuar empréstimo
+# # CdT001 - Efetuar Devolução
 
-Registrar os empréstimos para controlar as saídas de equipamentos.
+Registrar as devoluções para controlar as entradas de equipamentos.
 
 ## Caso de Uso
 
- - [CdU001 - Efetuar empréstimo](./CdU001–efetuarEmprestimo)   
+ - [CdU002 - Efetuar devolução](./CdU002–efetuarDevolucao)   
 
 ## Regras de Negócio ou Critérios de Aceitação
  
