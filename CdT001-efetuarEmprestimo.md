@@ -1,0 +1,30 @@
+# # CdT001 - Efetuar empréstimo
+
+Registrar os empréstimos para controlar as saídas de equipamentos.
+
+## Caso de Uso
+
+ - [CdU001 - Efetuar empréstimo](./CdU001–efetuarEmprestimo)   
+
+## Regras de Negócio ou Critérios de Aceitação
+ 
+- [RNG001](./regras_mensagens#rng001)
+- [RNG003](./regras_mensagens#rng003)
+- [RNG004](./regras_mensagens#rng004)
+- [RNG005](./regras_mensagens#rng005)
+
+ 
+ ## Cenário (Fluxo Principal) - [RNG001](./regras_mensagens#rng001) [RNG003](./regras_mensagens#rng003) [RNG005](./regras_mensagens#rng005)
+```gherkin
+Cenário: O usuário faz um empréstimo com sucesso
+ 
+Dado que o usuário solicite efetuar empréstimo
+ e que o item 103 exista no cadastro
+ e que o item está ativo
+ e que o item não está emprestado para nenhum usuário
+Quando o usuário informar o código de barras do item 103
+ e pressionar o botão adicionar
+Então o sistema realizará o empréstimo
+ e apresentará os detalhes do item
+ e exibe na listagem de item emprestados o item recém adicionado
+```
