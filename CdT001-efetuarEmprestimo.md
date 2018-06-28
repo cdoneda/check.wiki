@@ -74,7 +74,7 @@ Então o sistema NÃO realizará o empréstimo
  e não irá adicionar o item a listagem de empréstimos
 ```
 
- ## Cenário (Fluxo Principal) - [RNG003](./regras_mensagens#rng003) 
+ ## Cenário (Fluxo Principal) - [RNG001](./regras_mensagens#rng001) 
 ```gherkin
 Cenário: O usuário tenta fazer o empréstimo de um equipamento que não está cadastrado no sistema
  
