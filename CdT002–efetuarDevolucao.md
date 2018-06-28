@@ -1,4 +1,4 @@
-# # CdT001 - Efetuar Devolução
+# # CdT002 - Efetuar Devolução
 
 Registrar as devoluções para controlar as entradas de equipamentos.
 
