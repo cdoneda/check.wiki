@@ -29,7 +29,7 @@ Então o sistema realizará o empréstimo
  e exibe na listagem de item emprestados o item recém adicionado
 ```
 
- ## Cenário (Fluxo Principal) - [RNG001](./regras_mensagens#rng001) [RNG003](./regras_mensagens#rng003) [RNG005](./regras_mensagens#rng005)
+ ## Cenário (Fluxo Principal) - [RNG004](./regras_mensagens#rng004) 
 ```gherkin
 Cenário: O usuário tenta fazer do empréstimo do mesmo item mais de uma vez
  
@@ -42,4 +42,19 @@ Quando o usuário informar o código de barras do item 100
 Então o sistema NÃO realizará o empréstimo
  e exibira a mensagem "Você já retirou este item."
  e não irá duplicar o item a listagem de empréstimos
+```
+
+
+ ## Cenário (Fluxo Principal) - [RNG004](./regras_mensagens#rng004) 
+```gherkin
+Cenário: O usuário tenta fazer o empréstimo de um equipamento que não está liberado para empréstimo
+ 
+Dado que o usuário solicite efetuar empréstimo
+ e que o item 107 exista no cadastro
+ e que o item NÃO está BLOQUEADO
+Quando o usuário informar o código de barras do item 107
+ e pressionar o botão adicionar
+Então o sistema NÃO realizará o empréstimo
+ e exibira a mensagem "O Item não está disponível para empréstimo."
+ e não irá adicionar o item a listagem de empréstimos
 ```
