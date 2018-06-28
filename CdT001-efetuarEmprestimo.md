@@ -14,7 +14,7 @@ Registrar os empréstimos para controlar as saídas de equipamentos.
 - [RNG005](./regras_mensagens#rng005)
 
  
- ## Cenário (Fluxo Principal) - [RNG001](./regras_mensagens#rng001) [RNG003](./regras_mensagens#rng003) [RNG005](./regras_mensagens#rng005)
+ ## Cenário 1 (Fluxo Principal) - [RNG001](./regras_mensagens#rng001) [RNG003](./regras_mensagens#rng003) [RNG005](./regras_mensagens#rng005)
 ```gherkin
 Cenário: O usuário faz um empréstimo com sucesso
  
@@ -29,7 +29,7 @@ Então o sistema realizará o empréstimo
  e exibe na listagem de item emprestados o item recém adicionado
 ```
 
- ## Cenário (Fluxo Principal) - [RNG004](./regras_mensagens#rng004) 
+ ## Cenário 2 (Fluxo Principal) - [RNG004](./regras_mensagens#rng004) 
 ```gherkin
 Cenário: O usuário tenta fazer do empréstimo do mesmo item mais de uma vez
  
@@ -45,7 +45,7 @@ Então o sistema NÃO realizará o empréstimo
 ```
 
 
- ## Cenário (Fluxo Principal) - [RNG005](./regras_mensagens#rng005) 
+ ## Cenário 3 (Fluxo Principal) - [RNG005](./regras_mensagens#rng005) 
 ```gherkin
 Cenário: O usuário tenta fazer o empréstimo de um equipamento que não está liberado para empréstimo
  
@@ -59,7 +59,7 @@ Então o sistema NÃO realizará o empréstimo
  e não irá adicionar o item a listagem de empréstimos
 ```
 
- ## Cenário (Fluxo Principal) - [RNG003](./regras_mensagens#rng003) 
+ ## Cenário 4 (Fluxo Principal) - [RNG003](./regras_mensagens#rng003) 
 ```gherkin
 Cenário: O usuário tenta fazer o empréstimo de um equipamento que já está emprestado para outro usuário
  
@@ -74,7 +74,7 @@ Então o sistema NÃO realizará o empréstimo
  e não irá adicionar o item a listagem de empréstimos
 ```
 
- ## Cenário (Fluxo Principal) - [RNG001](./regras_mensagens#rng001) 
+ ## Cenário 5 (Fluxo Principal) - [RNG001](./regras_mensagens#rng001) 
 ```gherkin
 Cenário: O usuário tenta fazer o empréstimo de um equipamento que não está cadastrado no sistema
  
