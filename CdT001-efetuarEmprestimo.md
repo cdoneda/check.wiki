@@ -51,7 +51,7 @@ Cenário: O usuário tenta fazer o empréstimo de um equipamento que não está 
  
 Dado que o usuário solicite efetuar empréstimo
  e que o item 107 exista no cadastro
- e que o item NÃO está BLOQUEADO
+ e que o item está BLOQUEADO
 Quando o usuário informar o código de barras do item 107
  e pressionar o botão adicionar
 Então o sistema NÃO realizará o empréstimo
@@ -71,5 +71,18 @@ Quando o usuário informar o código de barras do item 101
  e pressionar o botão adicionar
 Então o sistema NÃO realizará o empréstimo
  e exibira a mensagem "O item já está emprestado."
+ e não irá adicionar o item a listagem de empréstimos
+```
+
+ ## Cenário (Fluxo Principal) - [RNG003](./regras_mensagens#rng003) 
+```gherkin
+Cenário: O usuário tenta fazer o empréstimo de um equipamento que não está cadastrado no sistema
+ 
+Dado que o usuário solicite efetuar empréstimo
+ e que o item 33 não exista no cadastro
+Quando o usuário informar o código de barras do item 33
+ e pressionar o botão adicionar
+Então o sistema NÃO realizará o empréstimo
+ e exibira a mensagem "A pesquisa não retornou resultados."
  e não irá adicionar o item a listagem de empréstimos
 ```
