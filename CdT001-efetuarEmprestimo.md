@@ -45,7 +45,7 @@ Então o sistema NÃO realizará o empréstimo
 ```
 
 
- ## Cenário (Fluxo Principal) - [RNG004](./regras_mensagens#rng004) 
+ ## Cenário (Fluxo Principal) - [RNG005](./regras_mensagens#rng005) 
 ```gherkin
 Cenário: O usuário tenta fazer o empréstimo de um equipamento que não está liberado para empréstimo
  
@@ -56,5 +56,20 @@ Quando o usuário informar o código de barras do item 107
  e pressionar o botão adicionar
 Então o sistema NÃO realizará o empréstimo
  e exibira a mensagem "O Item não está disponível para empréstimo."
+ e não irá adicionar o item a listagem de empréstimos
+```
+
+ ## Cenário (Fluxo Principal) - [RNG003](./regras_mensagens#rng003) 
+```gherkin
+Cenário: O usuário tenta fazer o empréstimo de um equipamento que já está emprestado para outro usuário
+ 
+Dado que o usuário solicite efetuar empréstimo
+ e que o item 101 exista no cadastro
+ e que o item está ativo
+ e o item está emprestado para outro usuário
+Quando o usuário informar o código de barras do item 101
+ e pressionar o botão adicionar
+Então o sistema NÃO realizará o empréstimo
+ e exibira a mensagem "O item já está emprestado."
  e não irá adicionar o item a listagem de empréstimos
 ```
